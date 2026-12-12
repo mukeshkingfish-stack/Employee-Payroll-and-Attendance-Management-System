@@ -1,5 +1,6 @@
 # Employee-Payroll-and-Attendance-Management-System
 A C program that stores employee details, records daily attendance, and calculates salary with allowances and deductions to get net pay. It generates payslips and monthly salary reports, and saves all data in files. It uses arrays, structures, union, pointers, functions, file pointers and storage classes for different purposes
+
 Features
 1 Add employees with name, department, basic salary and payment details (bank account or UPI ID)
 2 Automatic employee ID for every new employee
@@ -10,6 +11,7 @@ Features
 7 Monthly salary report for all employees
 8 All data is saved in files, so nothing is lost when the program is closed
 Files
+
 File	Purpose
 * payroll.c	- Source code
 * employees.dat -	Employee records (created on first run)
